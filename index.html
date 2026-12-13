@@ -32,7 +32,7 @@ h2{font-size:clamp(30px,4vw,44px);line-height:1.1;font-weight:600}
 h3{font-size:21px;line-height:1.3;font-weight:600}
 p{margin:0}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
-.eyebrow{font:600 13px/1 'Inter',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text);margin-bottom:14px}
+.eyebrow{font:600 13px/1.5 'Inter',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text);margin-bottom:14px}
 section{padding:96px 0}
 .section-head{max-width:760px;margin-bottom:48px}
 .section-head p{margin-top:16px;color:var(--muted);font-size:18px}
@@ -71,16 +71,16 @@ section{padding:96px 0}
 .badge{position:absolute;left:-28px;bottom:28px;background:var(--card);color:var(--ink);border-radius:12px;padding:12px 16px;font-size:14px;line-height:1.35;box-shadow:0 12px 32px rgba(0,0,0,.25)}
 .badge b{display:block;font-family:'Space Grotesk',sans-serif;font-size:16px}
 .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#3DBE7A;margin-right:6px}
-@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:48px}.photo{justify-self:start;max-width:300px}.badge{left:auto;right:-12px}}
+@media(max-width:900px){.hero{padding:56px 0 64px}.hero .wrap{grid-template-columns:1fr;gap:40px}.photo{justify-self:center;max-width:320px}.badge{left:16px;right:16px;bottom:16px;text-align:center}}
 
 /* stats */
 .stats{background:var(--ink-2);border-top:1px solid var(--line-dark)}
-.stats .wrap{display:grid;grid-template-columns:repeat(5,1fr)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
 .stat{padding:30px 18px;border-left:1px solid var(--line-dark)}
 .stat:first-child{border-left:none;padding-left:0}
 .stat .n{font:700 34px/1 'Space Grotesk',sans-serif;color:var(--accent-light)}
 .stat .l{margin-top:10px;font-size:14px;color:var(--muted-dark);line-height:1.4}
-@media(max-width:900px){.stats .wrap{grid-template-columns:repeat(2,1fr)}.stat{border-left:none;padding-left:0;border-top:1px solid var(--line-dark)}}
+@media(max-width:900px){.stats .wrap{grid-template-columns:repeat(2,1fr);column-gap:20px}.stat{border-left:none;padding:22px 0;border-top:1px solid var(--line-dark)}.stat:nth-child(-n+2){border-top:none}.stat .n{font-size:30px}}
 
 /* about */
 .about{display:grid;grid-template-columns:1fr 1fr;gap:64px}
@@ -107,6 +107,7 @@ section{padding:96px 0}
 figure{margin:0}
 .shot{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden;box-shadow:0 10px 30px rgba(19,33,46,.08)}
 figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+.lesson{margin:20px 0 4px;padding:16px 18px;border-left:3px solid var(--accent);background:var(--card);border-radius:0 10px 10px 0;color:var(--ink);font-size:16px}
 .kpis{display:flex;gap:28px;margin:20px 0 6px}
 .kpis div{font-size:14px;color:var(--muted);line-height:1.35}
 .kpis b{display:block;font:700 28px/1.1 'Space Grotesk',sans-serif;color:var(--ink)}
@@ -140,7 +141,7 @@ figcaption{font-size:13px;color:var(--muted);margin-top:8px}
 .video{position:relative;border-radius:12px;overflow:hidden;text-decoration:none;background:var(--ink)}
 .video img{aspect-ratio:4/5;object-fit:cover;width:100%;transition:transform .3s ease,opacity .3s ease;opacity:.92}
 .video:hover img{transform:scale(1.04);opacity:1}
-.video span{position:absolute;left:0;right:0;bottom:0;padding:28px 10px 10px;background:linear-gradient(transparent,rgba(10,18,26,.85));font-size:13px;font-weight:600;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.video span{display:block;padding:10px 12px;background:var(--ink);font-size:13px;font-weight:600;color:#F6F4EF;line-height:1.35}
 .video::after{content:"";position:absolute;top:12px;right:12px;width:30px;height:30px;border-radius:50%;background:rgba(232,121,43,.95) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l8 5-8 5z' fill='%2313212E'/%3E%3C/svg%3E") center/18px no-repeat}
 @media(max-width:900px){.videos{grid-template-columns:repeat(2,1fr)}}
 
@@ -180,6 +181,7 @@ footer{background:var(--ink);border-top:1px solid var(--line-dark);color:#8FA2B4
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 @media(max-width:900px){.contact{grid-template-columns:1fr;gap:40px}}
 
+@media(max-width:600px){section{padding:64px 0}.employer{margin-left:0;display:block}.item{flex-direction:column;gap:2px}.item time{order:-1;font-size:13px;font-weight:600;color:var(--accent-text)}.paper .icon{width:64px;height:80px}.paper .icon::after{top:12px;height:28px}.paper .icon::before{font-size:14px;left:10px;bottom:10px}.timeline{margin-left:4px}.job{padding-left:28px}}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
@@ -211,8 +213,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <p class="lede">I build the data and the operations behind automotive parts platforms: B2B ordering for trade customers, B2C stores for car owners, and now a marketplace at DOOZ. From the catalog and vehicle fitment to the delivered order.</p>
       <div class="btns">
         <a class="btn btn-primary" href="#work">See my work</a>
-        <a class="btn btn-ghost" href="assets/cv/Mohammed_AlSawalha_CV_Automotive.pdf" target="_blank" rel="noopener">CV · Automotive</a>
-        <a class="btn btn-ghost" href="assets/cv/Mohammed_AlSawalha_CV_Systems.pdf" target="_blank" rel="noopener">CV · Systems &amp; E-Commerce</a>
+        <a class="btn btn-ghost" href="assets/cv/Mohammed_AlSawalha_CV.pdf" target="_blank" rel="noopener">Download CV</a>
       </div>
     </div>
     <div class="photo">
@@ -226,9 +227,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   <div class="wrap">
     <div class="stat"><div class="n">10+</div><div class="l">years of work experience, 3 in automotive e-commerce</div></div>
     <div class="stat"><div class="n">30K+</div><div class="l">active items managed across two platforms</div></div>
+    <div class="stat"><div class="n">13K+</div><div class="l">product-to-vehicle fitment records structured</div></div>
     <div class="stat"><div class="n">2,349</div><div class="l">vehicles added to the DOOZ parts catalog</div></div>
-    <div class="stat"><div class="n">36%</div><div class="l">inventory reduction through demand-driven buying</div></div>
-    <div class="stat"><div class="n">39→42%</div><div class="l">gross margin growth at JoPart</div></div>
   </div>
 </div>
 
@@ -269,7 +269,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
           <li>Structured 13,000+ product-to-vehicle records and led the migration from the legacy platform</li>
           <li>Built a VIN-based matching tool to confirm fitment for the exact vehicle</li>
           <li>Closed about 85% of a 6,660-item gap in OE numbers and vehicle links</li>
-          <li>DENSO OE cross-reference study built from supplier PDF catalogs</li>
+          <li>OE cross-reference study matching original numbers to supplier part numbers</li>
           <li>Item-definition SOP and a standard template for purchasing</li>
         </ul>
       </div>
@@ -307,7 +307,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
           <li>Custom Odoo order view: service type, delivery status, sales source and area</li>
           <li>End-to-end operations: sales, pricing, invoicing, warehouse, installation, after-sales</li>
         </ul>
-        <div class="kpis"><div><b>36%</b>lower inventory</div><div><b>+3pp</b>gross margin</div></div>
+        <p class="lesson">Once stock and vehicle fitment were visible online, customers found the right part on their own, selling got easier and inventory came down.</p>
         <a class="link" href="https://www.jopart.com" target="_blank" rel="noopener">Visit jopart.com →</a>
       </div>
       <div class="shots">
@@ -363,7 +363,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
           <li>Oversaw two e-commerce platforms, aeparts.jo on ASP.NET and jopart.com on Odoo, plus an internal ERP.</li>
           <li>Managed 30,000+ active items: descriptions, images, OE references and vehicle fitment (2,000+ applications).</li>
           <li>Led B2B development: customer onboarding, pricing structure analysis and a customer orders reporting system.</li>
-          <li>Led the DENSO OE cross-reference project and wrote SOPs for item registration and purchasing data.</li>
+          <li>Led an OE cross-reference project and wrote SOPs for item registration and purchasing data.</li>
         </ul>
       </div>
       <div class="job reveal">
@@ -372,7 +372,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
         <p class="org">JoPart</p>
         <ul>
           <li>Led end-to-end operations: sales, pricing, invoicing, warehouse, installation and after-sales.</li>
-          <li>Reduced inventory by 36% and grew gross margin from 39% to 42% through demand-driven purchasing.</li>
+          <li>Brought stock and fitment online and moved purchasing to real demand, which made selling easier and reduced inventory.</li>
           <li>Designed SOPs for all departments and KPI and employee evaluation frameworks.</li>
           <li>Ran campaigns (flash sales, White Friday, seasonal offers) and presented brand videos.</li>
         </ul>
@@ -445,11 +445,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <div class="section-head reveal">
       <p class="eyebrow">Brand content</p>
       <h2>Explaining parts to customers on camera</h2>
-      <p>As JoPart’s brand ambassador I presented short educational videos that turn technical specs into plain language, including an interview on Amman TV.</p>
+      <p>As JoPart’s brand ambassador I presented short educational videos that turn technical specs into plain language, and gave an interview explaining how the website helps customers and its impact on the business.</p>
     </div>
     <div class="videos reveal">
       <a class="video" href="https://www.instagram.com/reel/C-hQmtpseoN/" target="_blank" rel="noopener"><img src="assets/img/video-01.webp" alt="" loading="lazy"><span>Inside the warehouse</span></a>
-      <a class="video" href="https://www.instagram.com/reel/C_NVbPfC_Ez/" target="_blank" rel="noopener"><img src="assets/img/video-02.webp" alt="" loading="lazy"><span>Amman TV interview</span></a>
+      <a class="video" href="https://www.instagram.com/reel/C_NVbPfC_Ez/" target="_blank" rel="noopener"><img src="assets/img/video-02.webp" alt="" loading="lazy"><span>Interview: the website’s impact</span></a>
       <a class="video" href="https://www.instagram.com/reel/C_5KrJhCuod/" target="_blank" rel="noopener"><img src="assets/img/video-03.webp" alt="" loading="lazy"><span>Product video 3</span></a>
       <a class="video" href="https://www.instagram.com/reel/DAZSpIxigAJ/" target="_blank" rel="noopener"><img src="assets/img/video-04.webp" alt="" loading="lazy"><span>Product video 4</span></a>
       <a class="video" href="https://www.instagram.com/reel/DCZRLTMNLXr/" target="_blank" rel="noopener"><img src="assets/img/video-05.webp" alt="" loading="lazy"><span>Product video 5</span></a>
